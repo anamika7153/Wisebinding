@@ -183,6 +183,67 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+  slug: "canva-for-small-businesses",
+  name: "Canva for Small Businesses",
+  tagline:
+    "A Professional Brand & Marketing Design Playbook for Small Business Owners",
+  category: "Design & Small Business",
+  format: "PDF e-book · 146 pages",
+  description:
+    "Most small business owners know they should post on Instagram. Few have the time. This book replaces daily guessing with one planned session a month. You set up Canva once, build your own templates, plan 30 days of content and make the whole month's posts in one batch. It is written for Indian small business owners with no designer: home businesses, boutiques, salons, cafés, coaches, freelancers and online sellers. It includes festival planning and Hindi and Hinglish tips. You can follow it with a free Canva account.",
+
+  images: [
+    {
+      src: "/images/wisebinding-paper-landscape.webp",
+      thumb: "/images/wisebinding-paper-landscape-640.webp",
+      alt: "Canva for Small Businesses — navy book with a storefront illustration and sculptural ivory paper",
+    },
+  ],
+
+  benefits: [
+    "Plan 30 days of content in one sitting, with festivals marked in advance",
+    "Make your page look consistent: set your colours, fonts and logo once",
+    "Create posts faster by editing your own templates, not starting from a blank page",
+    "Write captions, hooks and calls to action for the whole month in one session",
+  ],
+  features: [
+    "A 5-part method: Brand, Plan, Create, Batch, Publish",
+    "13 chapters with a hands-on task at the end of each one",
+    "A template system with 6 core layouts and 10 post types",
+    "Carousels, Stories and Reel covers that match your brand",
+    "A timed 2-hour monthly batch workflow",
+    "Scheduling, a monthly results tracker and a pre-publish safety checklist",
+  ],
+  includes: [
+    "146-page PDF e-book: introduction, 13 chapters, appendix and conclusion",
+    "Worksheets: 30-day content calendar, Brand Sheet, 2-hour batch checklist, caption bank, festival planner and monthly tracker",
+    "Cheat sheets: Instagram sizes, Canva shortcuts, design rules, 50 hook starters and an AI prompt library",
+    "20 practice challenges",
+  ],
+  faqs: [
+    {
+      q: "Do I need design experience?",
+      a: "No. The design rules are in plain language, and you build from templates.",
+    },
+    {
+      q: "Do I need Canva Pro?",
+      a: "No. A free Canva account is enough. The book gives a free-plan workaround for each paid feature.",
+    },
+    {
+      q: "Are ready-made templates included?",
+      a: "No. The book shows you how to build your own core templates, step by step.",
+    },
+    {
+      q: "Is a month of posts in 2 hours realistic?",
+      a: "After the one-time setup, yes. Your first session will take longer, and the book says so.",
+    },
+    {
+      q: "Will it get me followers or sales?",
+      a: "No book can promise that. It helps you post consistently and look professional.",
+    },
+  ],
+  },
 ];
 
 /** Optional bundles, populated only when a real offer is available. */
