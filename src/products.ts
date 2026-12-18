@@ -186,6 +186,9 @@ export const products: Product[] = [
   {
   slug: "canva-for-small-businesses",
   name: "Canva for Small Businesses",
+  price: 499,
+  originalPrice: 799,
+  buyUrl: "https://superprofile.bio/vp/excel-for-office-jobs",
   tagline:
     "A Professional Brand & Marketing Design Playbook for Small Business Owners",
   category: "Design & Small Business",
